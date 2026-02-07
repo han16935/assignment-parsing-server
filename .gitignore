@@ -217,6 +217,8 @@ pyrightconfig.json
 [Ll]ib64
 [Ll]ocal
 [Ss]cripts
+# 브랜치 생성 위한 script 존재
+!.github/scripts/
 pyvenv.cfg
 pip-selfcheck.json
 
